@@ -4,11 +4,15 @@ Copy the PowerLSS module to "**C:\Program Files\WindowsPowerShell\Modules\PowerL
 
 ### Configure PowerLSS
 
-You can choose to configure PowerLSS by using either :
- - full command-line
- - template configurations
+You can define configuration settings using the **Set-LSS_Configuration** cmdlet and define this configuration as current with **Set-LSS_CurrentConfiguration**. 
 
-If you plan to use template configurations, you can define configuration settings using the **Set-LSS_Configuration** cmdlet
+If you don't, PowerLSS will use default values for settings.
+
+This is the default setup for PowerLSS.
+
+Then, you can create additional configurations and switch between them when needed by using **Set-LSS_CurrentConfiguration**.
+
+Or, for an advanced use, when the PowerLSS scheduled task will be created, you can modify it manually and define arguments values that suits your use case.
 
 ### Copy script files
 
@@ -16,7 +20,7 @@ Copy your script files to the script folder. By default, this is the **PostInsta
 
 ### Install PowerLSS scheduled task
 
-Use the **Install-PowerLSS** cmdlet to set up the PowerLSS scheduled task
+Use the **Install-PowerLSS** cmdlet to create the PowerLSS scheduled task
 
 ### Run PowerLSS
 

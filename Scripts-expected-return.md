@@ -1,1 +1,0 @@
-Description of the PSCustomObject that must be returned by scripts
